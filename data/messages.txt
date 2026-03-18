@@ -1,0 +1,20 @@
+Hello,
+
+This is dummy message one for testing email automation.
+
+Regards,
+Team
+---
+Hello,
+
+This is dummy message two for testing email automation.
+
+Regards,
+Team
+---
+Hello,
+
+This is dummy message three for testing email automation.
+
+Regards,
+Team
