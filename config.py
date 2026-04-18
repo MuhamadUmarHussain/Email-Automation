@@ -13,8 +13,8 @@ SMTP_SERVER = "smtp.gmail.com"
 SMTP_PORT = 465
 
 BATCH_SIZE = 5        # emails per batch
-DELAY_BETWEEN_BATCH = 10  # seconds
-DELAY_BETWEEN_EMAILS = 2  # seconds
+DELAY_BETWEEN_BATCH = 30  # seconds
+DELAY_BETWEEN_EMAILS = 10  # seconds
 
 
 def _normalize_password(password: str) -> str:
